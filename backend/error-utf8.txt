@@ -1,0 +1,18 @@
+﻿[dotenv@17.3.1] injecting env (3) from .env -- tip: ΓÜÖ∩╕Å  specify custom .env file path with { path: '/custom/path/.env' }
+Server running on port 5000
+node : Error connecting to 
+MongoDB: bad auth : 
+Authentication failed.
+At line:1 char:1
++ node index.js 2>&1 | 
+Out-File -Encoding utf8 
+error-utf8.txt
++ ~~~~~~~~~~~~~~~~~~
+    + CategoryInfo           
+   : NotSpecified: (Error c  
+  onnectin...ication faile   
+ d.:String) [], RemoteExc    
+eption
+    + FullyQualifiedErrorId  
+   : NativeCommandError
+ 

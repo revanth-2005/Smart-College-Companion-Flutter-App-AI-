@@ -1,0 +1,257 @@
+﻿Compiling lib\main.dart for the Web...                          
+flutter : Unexpected wasm 
+dry run failure (255):
+At line:1 char:1
++ flutter build web 2>&1 | 
+Out-File -Encoding utf8 
+build_error.txt
++ ~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo           
+   : NotSpecified: (Unexpec  
+  ted wasm dry run failure   
+  (255)::String) [], Remo    
+teException
+    + FullyQualifiedErrorId  
+   : NativeCommandError
+ 
+
+Unhandled exception:
+Unsupported operation: 
+Cannot extract a file path 
+from a org-dartlang-untransla
+table-uri URI
+#0      _Uri.toFilePath 
+(dart:core/uri.dart:3433)
+#1      
+DryRunSummarizer._lintChecks 
+(package:dart2wasm/dry_run.da
+rt:150)
+#2      
+DryRunSummarizer.summarize (p
+ackage:dart2wasm/dry_run.dart
+:221)
+#3      compileToModule (pack
+age:dart2wasm/compile.dart:22
+4)
+<asynchronous suspension>
+#4      generateWasm (package
+:dart2wasm/generate_wasm.dart
+:81)
+<asynchronous suspension>
+#5      main (file:///C:/b/s/
+w/ir/x/w/sdk/pkg/dart2wasm/bi
+n/dart2wasm.dart:10)
+<asynchronous suspension>
+
+Use --no-wasm-dry-run to 
+disable these warnings.
+Target dart2js failed: 
+ProcessException: Process 
+exited abnormally with exit 
+code 1:
+Error: Couldn't resolve the 
+package 'shared_preferences' 
+in 'package:shared_preference
+s/shared_preferences.dart'.
+lib/core/services/api_service
+.dart:3:8:
+Error: Not found: 'package:sh
+ared_preferences/shared_prefe
+rences.dart'
+import 'package:shared_prefer
+ences/shared_preferences.dart
+';
+       ^
+lib/core/services/api_service
+.dart:14:25:
+Error: The getter 
+'SharedPreferences' isn't 
+defined for the type 
+'ApiService'.
+ - 'ApiService' is from 'pack
+age:smart_college/core/servic
+es/api_service.dart' ('lib/co
+re/services/api_service.dart'
+).
+    final prefs = await Share
+dPreferences.getInstance();
+                        
+^^^^^^^^^^^^^^^^^
+lib/core/services/api_service
+.dart:19:25:
+Error: The getter 
+'SharedPreferences' isn't 
+defined for the type 
+'ApiService'.
+ - 'ApiService' is from 'pack
+age:smart_college/core/servic
+es/api_service.dart' ('lib/co
+re/services/api_service.dart'
+).
+    final prefs = await Share
+dPreferences.getInstance();
+                        
+^^^^^^^^^^^^^^^^^
+lib/core/services/api_service
+.dart:24:25:
+Error: The getter 
+'SharedPreferences' isn't 
+defined for the type 
+'ApiService'.
+ - 'ApiService' is from 'pack
+age:smart_college/core/servic
+es/api_service.dart' ('lib/co
+re/services/api_service.dart'
+).
+    final prefs = await Share
+dPreferences.getInstance();
+                        
+^^^^^^^^^^^^^^^^^
+Error: Compilation failed.
+  Command: C:\Development\flu
+tter\bin\cache\dart-sdk\bin\d
+art.exe compile js --platform
+-binaries=C:\Development\flut
+ter\bin\cache\flutter_web_sdk
+\kernel 
+--invoker=flutter_tool 
+-Ddart.vm.product=true 
+-DFLUTTER_VERSION=3.38.7 
+-DFLUTTER_CHANNEL=stable -DFL
+UTTER_GIT_URL=https://github.
+com/flutter/flutter.git -DFLU
+TTER_FRAMEWORK_REVISION=3b62e
+fc2a3 -DFLUTTER_ENGINE_REVISI
+ON=78fc3012e4 -DFLUTTER_DART_
+VERSION=3.10.7 
+-DFLUTTER_WEB_USE_SKIA=true -
+DFLUTTER_WEB_USE_SKWASM=false
+ -DFLUTTER_WEB_CANVASKIT_URL=
+https://www.gstatic.com/flutt
+er-canvaskit/78fc3012e4588965
+7f72359b005af7beac47ba3d/ 
+--native-null-assertions 
+--no-source-maps -O4 
+--minify -o 
+C:\Development\Smart College 
+Companion App (Flutter + AI)\
+smart_college\.dart_tool\flut
+ter_build\802d50c6b58b779ef3c
+5a18a55c0f897\app.dill --pack
+ages=C:\Development\Smart 
+College Companion App 
+(Flutter + AI)\smart_college\
+.dart_tool\package_config.jso
+n --cfe-only 
+C:\Development\Smart College 
+Companion App (Flutter + AI)\
+smart_college\.dart_tool\flut
+ter_build\802d50c6b58b779ef3c
+5a18a55c0f897\main.dart
+#0      
+RunResult.throwException (pac
+kage:flutter_tools/src/base/p
+rocess.dart:153:5)
+#1      
+_DefaultProcessUtils.run (pac
+kage:flutter_tools/src/base/p
+rocess.dart:379:19)
+<asynchronous suspension>
+#2      Dart2JSTarget.build (
+package:flutter_tools/src/bui
+ld_system/targets/web.dart:20
+7:5)
+<asynchronous suspension>
+#3      _BuildInstance._invok
+eInternal (package:flutter_to
+ols/src/build_system/build_sy
+stem.dart:895:9)
+<asynchronous suspension>
+#4      
+Future.wait.<anonymous 
+closure> (dart:async/future.d
+art:546:21)
+<asynchronous suspension>
+#5      
+_BuildInstance.invokeTarget (
+package:flutter_tools/src/bui
+ld_system/build_system.dart:8
+33:32)
+<asynchronous suspension>
+#6      
+Future.wait.<anonymous 
+closure> (dart:async/future.d
+art:546:21)
+<asynchronous suspension>
+#7      
+_BuildInstance.invokeTarget (
+package:flutter_tools/src/bui
+ld_system/build_system.dart:8
+33:32)
+<asynchronous suspension>
+#8      
+FlutterBuildSystem.build (pac
+kage:flutter_tools/src/build_
+system/build_system.dart:653:
+16)
+<asynchronous suspension>
+#9      WebBuilder.buildWeb (
+package:flutter_tools/src/web
+/compile.dart:94:34)
+<asynchronous suspension>
+#10     
+BuildWebCommand.runCommand (p
+ackage:flutter_tools/src/comm
+ands/build_web.dart:296:5)
+<asynchronous suspension>
+#11     FlutterCommand.run.<a
+nonymous closure> (package:fl
+utter_tools/src/runner/flutte
+r_command.dart:1559:27)
+<asynchronous suspension>
+#12     
+AppContext.run.<anonymous 
+closure> (package:flutter_too
+ls/src/base/context.dart:154:
+19)
+<asynchronous suspension>
+#13     
+CommandRunner.runCommand (pac
+kage:args/command_runner.dart
+:212:13)
+<asynchronous suspension>
+#14     FlutterCommandRunner.
+runCommand.<anonymous 
+closure> (package:flutter_too
+ls/src/runner/flutter_command
+_runner.dart:487:9)
+<asynchronous suspension>
+#15     
+AppContext.run.<anonymous 
+closure> (package:flutter_too
+ls/src/base/context.dart:154:
+19)
+<asynchronous suspension>
+#16     FlutterCommandRunner.
+runCommand (package:flutter_t
+ools/src/runner/flutter_comma
+nd_runner.dart:422:5)
+<asynchronous suspension>
+#17     run.<anonymous 
+closure>.<anonymous closure> 
+(package:flutter_tools/runner
+.dart:104:11)
+<asynchronous suspension>
+#18     
+AppContext.run.<anonymous 
+closure> (package:flutter_too
+ls/src/base/context.dart:154:
+19)
+<asynchronous suspension>
+#19     main (package:flutter
+_tools/executable.dart:103:3)
+<asynchronous suspension>
+
+Compiling lib\main.dart for the Web...                             15.1s
+Error: Failed to compile 
+application for the Web.
